@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-RECYCLE</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;700&family=Roboto:wght@400;700&display=swap">
+    <link rel="stylesheet" href="styles4.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo-and-name">
+                <img src="logo.png" alt="E-RECYCLE Logo" class="header-logo-image-full">
+            </a>
+            <nav class="nav">
+                <a href="#" class="nav-link"onclick="location.href='index4.html'">Home</a>
+                <a href="#" class="nav-link"onclick="location.href='index6.html'">My Submissions</a>
+                <a href="#" class="nav-link"onclick="location.href='index7.html'">Submit E-waste</a>
+            </nav>
+            <div class="auth-buttons">
+                <button>Logout</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="content">
+        <div class="container main-content-wrapper">
+            <div class="card slideshow-container">
+                <a href="index5.html"> <div class="mySlides fade">
+                        <div class="slideshow-content">
+                            <div class="slideshow-text">
+                                <div class="text-block">
+                                    <h2>From E-Waste to Education</h2>
+                                    <p>Davao City - Thirty-three refurbished desktop computers have been turned over to Davao City High School this week through the "From E-waste to Education" project, an initiative that transforms unused electronics into valuable learning tools for students.</p>
+                                </div>
+                            </div>
+                            <div class="slideshow-image image-container">
+                                <img src="dict-palawan.jpg" alt="Students using computers" class="content-img">
+                            </div>
+                        </div>
+                    </div>
+                </a> <div class="mySlides fade">
+                    <div class="slideshow-content">
+                        <div class="slideshow-text">
+                            <div class="text-block">
+                                <h2>Repurposing for a Better Future</h2>
+                                <p>Our program transforms discarded electronics into valuable resources, creating a circular economy that benefits both the environment and our youth. We give old gadgets a second life by turning them into learning tools for schools and communities in need.</p>
+                            </div>
+                        </div>
+                        <div class="slideshow-image image-container">
+                            <img src="multi-layer-circuit-board.jpg" alt="Circuit boards" class="content-img">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mySlides fade">
+                    <div class="slideshow-content">
+                        <div class="slideshow-text">
+                            <div class="text-block">
+                                <h2>E-Waste to Empowerment</h2>
+                                <p>By keeping e-waste out of landfills and repurposing it for education, we're not just protecting the environment—we're empowering the next generation with technology and knowledge.</p>
+                            </div>
+                        </div>
+                        <div class="slideshow-image image-container">
+                            <img src="42.jpg" alt="Kids with tablets" class="content-img">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dot-container">
+                    <span class="dot" onclick="currentSlide(1)"></span>
+                    <span class="dot" onclick="currentSlide(2)"></span>
+                    <span class="dot" onclick="currentSlide(3)"></span>
+                </div>
+            </div>
+            
+            <div class="video-card-wrapper">
+                <div class="card youtube-text-block">
+                    <div class="youtube-container">
+                        <iframe class="youtube-video" src="https://www.youtube-nocookie.com/embed/4MsLlnUm7nM?si=YjQ7-vwoSfHJ34wE" title="YouTube videos player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div class="text-block">
+                        <p>"Take a closer look at how we turn yesterday's discarded electronics into tomorrow's opportunities. In this video, you'll see the entire journey—how old computers, phones, and other gadgets are collected, recycled, and given a second life as valuable learning tools for schools and communities in need. By keeping e-waste out of landfills and repurposing it for education, we're not just protecting the environment—we're empowering the next generation with technology and knowledge."</p>
+                    </div>
+                </div>
+
+                <div class="card youtube-text-block">
+                    <div class="youtube-container">
+                        <iframe class="youtube-video"src="https://www.youtube.com/embed/tB8ExMvuawI?si=_Plb6vNQHKB4V22y" title="YouTube videos player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div class="text-block">
+                        <p>"E-waste is a rapidly growing global problem, but it also presents a significant opportunity. This video explains the hazardous materials found in electronic devices and the innovative processes used to safely dismantle and recycle them. Learn about the importance of proper e-waste disposal and how it can contribute to a healthier planet."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script>
+        let slideIndex = 1;
+        showSlides(slideIndex);
+
+        function currentSlide(n) {
+            showSlides(slideIndex = n);
+        }
+
+        function showSlides(n) {
+            let i;
+            let slides = document.getElementsByClassName("mySlides");
+            let dots = document.getElementsByClassName("dot");
+            if (n > slides.length) {slideIndex = 1}
+            if (n < 1) {slideIndex = slides.length}
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            for (i = 0; i < dots.length; i++) {
+                dots[i].className = dots[i].className.replace(" active", "");
+            }
+            slides[slideIndex-1].style.display = "flex";
+            dots[slideIndex-1].className += " active";
+        }
+    </script>
+</body>
+</html>
